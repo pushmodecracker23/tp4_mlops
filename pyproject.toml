@@ -1,0 +1,27 @@
+[project]
+name = "tp4-chaine-mlops"
+version = "0.1.0"
+description = "TP4 — la chaîne MLOps complète : entraîner, juger, servir, surveiller"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.9.1",
+    "transformers[torch]>=4.57.3",
+    "peft>=0.18.0",
+    "datasets>=4.4.1",
+    "accelerate>=1.12.0",
+    "pydantic-settings>=2.0.0",
+    "mlflow>=3.7.0",
+    "boto3>=1.41.0",  # client S3 : le script dépose les artefacts dans RustFS
+    "prefect==3.9.3",  # orchestration : même version que le serveur (docker-compose.yml)
+    "fastapi>=0.115",  # le service (API web)
+    "uvicorn>=0.32",  # le serveur web qui fait tourner l'API
+    "prometheus-client>=0.21",  # les mesures du service, lues par Prometheus
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

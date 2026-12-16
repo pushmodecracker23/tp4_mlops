@@ -1,0 +1,15 @@
+# monitoring/prometheus.yml — ce que Prometheus va lire, et à quelle fréquence.
+global:
+  scrape_interval: 5s          # une lecture toutes les 5 secondes
+
+scrape_configs:
+  # La machine (CPU, mémoire), mesurée par node-exporter
+  - job_name: machine
+    static_configs:
+      - targets: ["node-exporter:9100"]
+
+  # Le service NLU (servir.py). Il tourne sur ta machine, pas dans Docker :
+  # depuis le conteneur, ta machine s'appelle host.docker.internal.
+  - job_name: service-nlu
+    static_configs:
+      - targets: ["host.docker.internal:8000"]

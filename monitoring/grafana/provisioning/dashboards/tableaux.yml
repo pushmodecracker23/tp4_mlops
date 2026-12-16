@@ -1,0 +1,10 @@
+# Les tableaux de bord sont des FICHIERS (monitoring/grafana/dashboards/*.json),
+# chargés au démarrage : on les versionne comme du code.
+apiVersion: 1
+providers:
+  - name: tp4
+    folder: TP4
+    type: file
+    allowUiUpdates: true
+    options:
+      path: /var/lib/grafana/dashboards

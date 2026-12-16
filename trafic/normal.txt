@@ -1,0 +1,34 @@
+# Trafic NORMAL : des demandes comme celles de l'entraînement (même domaine,
+# phrases courtes), mais écrites pour l'occasion : aucune n'est dans les jeux.
+réveille-moi à sept heures trente
+mets une alarme pour demain six heures
+programme un réveil à dix heures
+supprime mon alarme de demain
+annule l'alarme de sept heures
+efface tous mes réveils
+quelles alarmes sont actives
+est-ce que mon réveil est mis
+montre mes réveils
+quel temps fait-il à Rennes
+va-t-il pleuvoir à Lille demain
+la météo de demain
+fait-il chaud à Marseille
+mets du jazz
+joue un morceau de Céline Dion
+lance de la musique pop
+joue Bohemian Rhapsody
+ajoute un rendez-vous jeudi
+planifie une réunion demain à quatorze heures
+note le dîner de samedi
+qu'est-ce que j'ai lundi
+montre mon agenda de demain
+ai-je des rendez-vous vendredi
+les infos du jour
+quelles sont les nouvelles sur le cinéma
+donne-moi l'actualité sportive
+quand passe le prochain métro
+horaires du bus pour la gare
+à quelle heure part le train pour Nantes
+recette de gratin dauphinois
+comment faire des cookies
+donne-moi une recette de risotto

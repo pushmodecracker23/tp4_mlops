@@ -1,0 +1,26 @@
+# Trafic qui DÉRIVE : les utilisateurs demandent autre chose que ce que le
+# modèle a appris (nouveaux sujets, phrases longues, une autre langue).
+commande-moi une pizza quatre fromages avec une boisson, livrée avant vingt heures
+quel est le solde de mon compte bancaire et est-ce que mon virement est passé
+traduis cette phrase en anglais s'il te plaît
+allume la lumière du salon et baisse le chauffage de deux degrés
+combien de calories y a-t-il dans un croissant au beurre
+réserve une table pour quatre personnes dans un restaurant italien ce soir
+écris un petit poème sur la mer pour l'anniversaire de ma grand-mère
+rappelle-moi d'acheter du lait, des œufs et de la farine en rentrant du travail
+pourquoi mon ordinateur portable fait-il autant de bruit quand je joue
+envoie un message à Julie pour lui dire que je serai en retard d'une demi-heure
+quel est le cours de l'action Airbus aujourd'hui à la bourse de Paris
+trouve-moi un vol pas cher pour Lisbonne au départ de Bordeaux en juillet
+explique-moi comment fonctionne un transformeur dans un modèle de langage
+ouvre le portail du garage et ferme les volets de la chambre
+quelle est la capitale de l'Australie et combien d'habitants y vivent
+prends-moi un rendez-vous chez un médecin généraliste qui accepte la carte vitale
+what's the weather like in London tomorrow
+set an alarm for seven am please
+play some relaxing music for studying
+bonjour, j'aimerais vraiment que tu me réveilles demain matin vers sept heures car j'ai un entretien important
+dis-moi s'il va faire beau ce week-end parce que nous voulons partir camper avec les enfants à la montagne
+peux-tu me lire les dernières nouvelles sur les élections et sur la réforme des retraites en détail
+calcule combien je dois payer si je partage une addition de quatre-vingt-sept euros entre trois amis
+active le mode avion et coupe toutes les notifications jusqu'à demain matin
